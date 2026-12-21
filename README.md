@@ -2,6 +2,8 @@
 I kin Wanderer! The only ships ill c+h with are Kazuscara and sethoscara I'll c+h with other characters but pls don't think I ship it.
 
 ## YUMESHIPPERS DNI !!!
+
+avoid hiding me if not necessary 💔 
               
 <img width="1003" height="565" alt="image" src="https://github.com/user-attachments/assets/25f64505-2073-401c-90d2-963e0d507012" />
 
